@@ -1,2 +1,2 @@
-# Legal-Tweakss
-Roblox optimization tweaks for Windows
+# AmethystTweaks
+PC optimization tweaks for Windows
